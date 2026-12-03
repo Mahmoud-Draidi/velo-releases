@@ -12,15 +12,17 @@ Velo connects you directly to your friends' PCs with end-to-end encryption — n
 
 ## What You Can Do in Velo
 
+- **Sections & Voice Channel Chats** — Group text and voice channels under your own section headings and drag channels and sections to reorder them. Every voice channel has its own text chat too: hover it and click the chat button.
+- **Message Editing, Spoilers & Picture Editor** — Edit messages right where they are, copy them from the hover toolbar, see who reacted by hovering a reaction, and mark pictures as spoilers (blurred until clicked). Rename and crop pictures before you send them.
 - **Custom Look & Resizable Panels** — Pick custom accent and background theme colours in **Settings → Appearance**, scale the UI from 75% to 175% (`Ctrl + = / - / 0`), and drag panel edges to resize your channel, DM, and member lists.
 - **Rich Profiles & Animated GIFs** — Add an "About me" bio, profile banner picture or colour in **Settings → My Profile**, and use animated GIF avatars, banners, and server icons.
 - **Call Grid, Movable Mini Player & Pop-Out** — Watch streams and participants in a clean call grid, pop a stream out into its own window, fullscreen with auto-hiding controls, drag the docked mini player anywhere over chat, and see who's watching any stream.
 - **Sharp Screen Sharing & Text Clarity Mode** — Share your screen or a specific game/window with its sound included in 1080p60, 1440p60, or sharp **Text clarity** mode for code and documents, with quick stream mute & volume controls.
 - **Crystal-Clear Voice & Custom Hotkeys** — Hop into server voice channels or DM calls with **DeepFilterNet** AI noise suppression, echo cancellation, mic & master volume sliders, and Mute / Deafen / Push-to-Talk hotkeys bound to any keyboard key or mouse button.
-- **Friends, Status & Game Overlay** — Add friends with simple friend links, see who's Active Now, show custom status notes and current games, and see floating transparent voice avatars over fullscreen games.
+- **Friends, Status & Game Overlay** — Add friends with simple friend links (DMs are friends-only, so no spam), see who's Active Now, show custom status notes and current games, and see floating transparent voice avatars over fullscreen games.
 - **Pinned Messages & Clipboard Media** — Pin important messages in channels and DMs, paste images directly with `Ctrl+V`, copy images from chat, enjoy link previews, color emoji, and full right-to-left (Arabic/Hebrew) text support.
 - **Storage Controls & Private Backups** — Manage disk space, set auto-cleanup rules, export server archives in **Settings → Storage**, link another PC on the same Wi-Fi with a short code, and keep encrypted backups with a 24-word recovery phrase.
-- **Automatic, Call-Safe Updates** — Updates download silently in the background, are cryptographically verified before installing, and never restart while you're in a call or screen share.
+- **Automatic, Call-Safe Updates** — Updates download silently in the background, are cryptographically verified before installing, and never restart while you're in a call or screen share. A **What's new** window shows what changed after each update.
 
 ---
 
