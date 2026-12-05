@@ -12,12 +12,14 @@ Velo connects you directly to your friends' PCs with end-to-end encryption — n
 
 ## What You Can Do in Velo
 
+- **Server Statistics, Mastery Badges & Yearly Awards** — See who spent the most time in voice, streamed the most, sent the most messages and gave the most reactions in each server, earn badges from Bronze to Legendary as you reach each level, and celebrate last year's winners every 1 January.
 - **Server Folders, Drag Ordering & Menus** — Organize servers into collapsible folders, drag servers and folders into your own order on the left rail, and right-click any server or channel for quick actions (mark as read, mute, invite, rename, leave, or delete).
 - **Direct Calls & Unread Badges** — See unread DM avatars and your active call friend with a green phone badge right under Home. Direct calls embed the resizable voice & screen-share board right above your DM chat.
 - **Sections & Voice Channel Chats** — Group text and voice channels under your own section headings and drag channels and sections to reorder them. Every voice channel has its own text chat too: hover it and click the chat button.
 - **Message Editing, Reactions & Cross-Message Selection** — Edit messages inline (including adding or pasting pictures), react with your 4 most-used emojis on hover or favorite reactions from the right-click menu, drag across multiple messages to select and copy text & pictures, and mark pictures as spoilers or crop them before sending.
-- **Custom Look & Resizable Panels** — Pick custom accent and background theme colours in **Settings → Appearance**, scale the UI from 75% to 175% (`Ctrl + = / - / 0`), and drag panel edges to resize your channel, DM, member, and direct-call panels.
-- **Rich Profiles & Animated GIFs** — Edit your profile right on a live preview of your profile card in **Settings → My Profile**: picture, name, "About me" bio, and a banner picture (with crop) or colour. Animated GIF avatars, banners, and server icons are supported.
+- **Custom Look & Resizable Panels** — Start from Velo's deep navy theme or pick custom accent and background theme colours in **Settings → Appearance**, scale the UI from 75% to 175% (`Ctrl + = / - / 0`), and drag panel edges to resize your channel, DM, member, and direct-call panels.
+- **Rich Profiles & Animated GIFs** — Edit your profile in **Settings → My Profile** with a live preview of your card: picture, name, pronouns, "About me" bio, a banner picture (with crop) or colour, and a profile theme colour with a glowing border. Animated GIF avatars, banners, and server icons are supported.
+- **Same Emoji for Everyone & a Lively Interface** — Velo ships with Twemoji, so everyone sees the same emoji on any Windows version. Call controls animate the way they work, and scrolling, panels and windows move smoothly. Back and forward buttons take you through the channels and DMs you visited.
 - **Watch Several Shares at Once** — Watch multiple screen shares together with their sound mixed, each with its own volume and mute. Click a share to put it on the big screen, right-click it for more controls, pop it out into its own window or go fullscreen, drag the mini player anywhere over chat, and see who's watching each share.
 - **Sharp 1080p 120 fps, 1440p60 & Text Clarity Sharing** — Share your screen or a specific game/window with its sound included (Windows 10 2004+ & Windows 11) in 1080p120, 1080p60, 1440p60, or sharp **Text clarity** mode for code and documents.
 - **Crystal-Clear Voice & Custom Hotkeys** — Hop into server voice channels or DM calls with **DeepFilterNet** AI noise suppression, echo cancellation, mic & master volume sliders, Mute / Deafen / Push-to-Talk hotkeys bound to any keyboard key or mouse button, startup sounds, and control over which sound effects play.
@@ -33,7 +35,7 @@ Velo connects you directly to your friends' PCs with end-to-end encryption — n
 1. Download **`Velo-win-Setup.exe`** from the [Latest Release](../../releases/latest) and run it (installs for your user account — no admin rights needed).
 2. **Windows SmartScreen (Beta builds):** Because Beta builds are not yet Authenticode-signed, Windows may show a SmartScreen prompt on first launch — click **More info → Run anyway**.
 3. **Windows Firewall:** Click **Allow** for **Private** and **Public** networks if prompted so calls connect directly between friends for the lowest latency.
-4. **Windows 11 N / KN users:** If screen sharing says Media Foundation is missing, install Windows' Media Feature Pack or open **Settings → General → Video Codecs** for one-click Cisco OpenH264 setup.
+4. **Windows 11 N / KN users:** If screen sharing says Media Foundation is missing, install Windows' Media Feature Pack or open **Settings → Screen Share → Video Codecs** for one-click Cisco OpenH264 setup.
 
 ---
 
