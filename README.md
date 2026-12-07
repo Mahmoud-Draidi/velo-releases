@@ -12,7 +12,10 @@ Velo connects you directly to your friends' PCs with end-to-end encryption — n
 
 ## What You Can Do in Velo
 
-- **Server Statistics, Mastery Badges & Yearly Awards** — See who spent the most time in voice, streamed the most, sent the most messages and gave the most reactions in each server, earn badges from Bronze to Legendary as you reach each level, and celebrate last year's winners every 1 January.
+- **Profile Looks** — Dress up your profile with animated decorations, nameplates and card effects in **Settings → My Profile**. Profile cards show mutual friends and servers and when someone joined.
+- **Message Requests, Saved Messages & Read Receipts** — Get message requests from people you share a server with, send several pictures in one message, see when a DM was read, and keep notes and files in Saved Messages, a private chat with yourself.
+- **Quick Switcher** — Press `Ctrl + K` to jump to any server, channel or DM, or search your messages. Settings has its own search box too.
+- **Server Statistics, Mastery Badges & Yearly Awards** — See who spent the most time in voice and in games, streamed the most, sent the most messages and gave the most reactions in each server, earn badges from Bronze to Legendary as you reach each level, and celebrate last year's winners every 1 January.
 - **Server Folders, Drag Ordering & Menus** — Organize servers into collapsible folders, drag servers and folders into your own order on the left rail, and right-click any server or channel for quick actions (mark as read, mute, invite, rename, leave, or delete).
 - **Direct Calls & Unread Badges** — See unread DM avatars and your active call friend with a green phone badge right under Home. Direct calls embed the resizable voice & screen-share board right above your DM chat.
 - **Sections & Voice Channel Chats** — Group text and voice channels under your own section headings and drag channels and sections to reorder them. Every voice channel has its own text chat too: hover it and click the chat button.
