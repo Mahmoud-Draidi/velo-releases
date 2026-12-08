@@ -12,6 +12,7 @@ Velo connects you directly to your friends' PCs with end-to-end encryption — n
 
 ## What You Can Do in Velo
 
+- **Play Together** — Let friends in a call control your game or video with their mouse, keyboard or controller, only with your permission. Take control back at any time with one button or a hotkey, and Game mode keeps the delay low for whoever is playing.
 - **Profile Looks** — Dress up your profile with animated decorations, nameplates and card effects in **Settings → My Profile**. Profile cards show mutual friends and servers and when someone joined.
 - **Message Requests, Saved Messages & Read Receipts** — Get message requests from people you share a server with, send several pictures in one message, see when a DM was read, and keep notes and files in Saved Messages, a private chat with yourself.
 - **Quick Switcher** — Press `Ctrl + K` to jump to any server, channel or DM, or search your messages. Settings has its own search box too.
