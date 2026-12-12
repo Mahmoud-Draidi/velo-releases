@@ -12,6 +12,9 @@ Velo connects you directly to your friends' PCs with end-to-end encryption — n
 
 ## What You Can Do in Velo
 
+- **Roles, Permissions & Private Channels** — Create roles with their own colour, emoji or picture, choose exactly what each role can do for the whole server or per channel, and make private channels only the people you pick can see. Moderators get Members, Invites, Bans and Audit Log pages, timeouts, nicknames and slow mode.
+- **Voice Messages, Soundboard & Stickers** — Record voice messages right from the message box, play short sounds for everyone in a call, and send animated stickers from built-in packs, your servers' or your own, with suggestions when you send a single emoji.
+- **Forwarding, In-Chat Videos & Share Clips** — Forward a message to up to 10 chats at once, watch videos from links right inside the chat, and save the last seconds of your screen share as a clip with one key.
 - **Do Together** — Let friends in a call control your game or video with their mouse, keyboard or controller, only with your permission. Manage everyone in the call from one switch, answer pop-up requests even over your game, play friends' controllers as keyboard and mouse (with customizable keys) or a real controller, and take control back at any time with one button or a hotkey.
 - **Profile Looks** — Dress up your profile with animated decorations, nameplates and card effects in **Settings → My Profile**. Profile cards show mutual friends and servers and when someone joined.
 - **Message Requests, Saved Messages & Read Receipts** — Get message requests from people you share a server with, send several pictures in one message, see when a DM was read, and keep notes and files in Saved Messages, a private chat with yourself.
