@@ -55,6 +55,16 @@ Velo connects you directly to your friends' PCs with end-to-end encryption — n
 
 ---
 
+## Support Velo
+
+Velo is free, with no ads and no servers reading your messages. If you enjoy it and want to help keep it going, you can support its development:
+
+**[♥ Support on Polar](https://buy.polar.sh/polar_cl_nBig2nQXZOjq550tULEioAuk9NEF2Wqpg98yj2QLGF5)**
+
+Thank you, every bit helps.
+
+---
+
 ## Feedback & Security
 
 Developed by **Mahmoud Draidi**.
