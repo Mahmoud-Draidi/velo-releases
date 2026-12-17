@@ -6,11 +6,17 @@
 
 **Private, peer-to-peer voice, screen sharing, and chat for Windows 11.**
 
+Velo connects you directly to your friends' PCs with end-to-end encryption — no central servers storing your messages, no subscriptions, and no bloated browser shell.
+
+---
+
+## Support Velo
+
+Velo is free, with no ads and no servers reading your messages. If you enjoy it and want to help keep it going, you can support its development. Thank you, every bit helps.
+
 <p align="center">
   <a href="https://buy.polar.sh/polar_cl_nBig2nQXZOjq550tULEioAuk9NEF2Wqpg98yj2QLGF5"><img src="https://img.shields.io/badge/Support_Velo-E14B8A?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Support Velo" height="36"></a>
 </p>
-
-Velo connects you directly to your friends' PCs with end-to-end encryption — no central servers storing your messages, no subscriptions, and no bloated browser shell.
 
 ---
 
@@ -56,16 +62,6 @@ Velo connects you directly to your friends' PCs with end-to-end encryption — n
 - Messages, voice, and screen shares are **end-to-end encrypted** directly between participants.
 - Every update from this repository is verified by Velo against a signed release manifest (`releases.win.json.sig`, Key ID `b816e1baece9c0c2`) and SHA-256 checksums before anything is installed.
 - This public repository hosts **only compiled Windows releases and signed update feeds** (no source code — GitHub's auto-generated `Source code` archives only snapshot this README and logo).
-
----
-
-## Support Velo
-
-Velo is free, with no ads and no servers reading your messages. If you enjoy it and want to help keep it going, you can support its development:
-
-**[♥ Support on Polar](https://buy.polar.sh/polar_cl_nBig2nQXZOjq550tULEioAuk9NEF2Wqpg98yj2QLGF5)**
-
-Thank you, every bit helps.
 
 ---
 
