@@ -6,6 +6,10 @@
 
 **Private, peer-to-peer voice, screen sharing, and chat for Windows 11.**
 
+<p align="center">
+  <a href="https://buy.polar.sh/polar_cl_nBig2nQXZOjq550tULEioAuk9NEF2Wqpg98yj2QLGF5"><img src="https://img.shields.io/badge/Support_Velo-E14B8A?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Support Velo" height="36"></a>
+</p>
+
 Velo connects you directly to your friends' PCs with end-to-end encryption — no central servers storing your messages, no subscriptions, and no bloated browser shell.
 
 ---
