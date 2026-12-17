@@ -8,7 +8,6 @@
 
 Velo connects you directly to your friends' PCs with end-to-end encryption — no central servers storing your messages, no subscriptions, and no bloated browser shell.
 
----
 
 ## Support Velo
 
@@ -18,7 +17,6 @@ Velo is free, with no ads and no servers reading your messages. If you enjoy it 
   <a href="https://buy.polar.sh/polar_cl_nBig2nQXZOjq550tULEioAuk9NEF2Wqpg98yj2QLGF5"><img src="https://img.shields.io/badge/Support_Velo-E14B8A?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Support Velo" height="36"></a>
 </p>
 
----
 
 ## What You Can Do in Velo
 
